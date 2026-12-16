@@ -57,7 +57,7 @@ Third-party package licenses are provided by their upstream repositories.</strin
 Resolved Swift packages:
 - swift-composable-architecture 1.26.2 (MIT License)
 - combine-schedulers 1.2.2
-- swift-case-paths 1.11.0
+- swift-case-paths 1.11.1
 - swift-clocks 1.1.1
 - swift-concurrency-extras 1.4.3
 - swift-custom-dump 1.7.3
