@@ -55,7 +55,7 @@ Third-party package licenses are provided by their upstream repositories.</strin
 			<string>Product used directly: ComposableArchitecture.
 
 Resolved Swift packages:
-- swift-composable-architecture 1.26.2 (MIT License)
+- swift-composable-architecture 1.27.0 (MIT License)
 - combine-schedulers 1.2.2
 - swift-case-paths 1.11.1
 - swift-clocks 1.1.1
