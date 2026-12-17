@@ -33,7 +33,7 @@ extension Language {
         case .englishNWL: 196_601
         case .englishWOW: 195_383
         case .french: 407_128
-        case .polish: 2_901_474
+        case .polish: 2_930_759
         }
     }
 }

@@ -15,7 +15,7 @@ enum Language: String, CaseIterable, Hashable, Sendable {
     case englishWOW = "en_WOW"
     /// ODS 9 (L'Officiel du Scrabble)
     case french = "fr_ODS"
-    /// OSPS Update 52 (Oficjalny słownik polskiego scrabblisty)
+    /// OSPS Update 53 (Oficjalny słownik polskiego scrabblisty)
     case polish = "pl_OSPS"
 
     /// The locale used to remove diacritics from user input before DAWG lookup; `nil` preserves them.

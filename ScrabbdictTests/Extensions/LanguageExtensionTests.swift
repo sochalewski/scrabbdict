@@ -22,4 +22,10 @@ final class LanguageExtensionTests: XCTestCase {
     func testPointsIgnoreUnsupportedCharacters() {
         XCTAssertEqual(Language.englishCSW.points(for: "a?1😀"), 1)
     }
+
+    func testWordCountsMatchBundledDictionaries() throws {
+        for language in Language.allCases {
+            XCTAssertEqual(try DAWG(language: language).count, language.wordCount, "\(language)")
+        }
+    }
 }
