@@ -58,7 +58,7 @@ Resolved Swift packages:
 - swift-composable-architecture 1.27.0 (MIT License)
 - combine-schedulers 1.2.2
 - swift-case-paths 1.11.1
-- swift-clocks 1.1.1
+- swift-clocks 1.1.2
 - swift-concurrency-extras 1.4.3
 - swift-custom-dump 1.7.3
 - swift-dependencies 1.17.2
